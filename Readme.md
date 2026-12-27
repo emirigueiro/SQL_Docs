@@ -70,6 +70,7 @@ display(HTML(doc))
 
 From the command line, `python -m sqldocs.main file.sql > file.html` prints the HTML.
 
+![Screenshot HTML](Screeshot_SQL_Docs_test.png)
 ___________________________________________________________________________________________________________________________________________
 
 ## 📑 Framework to copy
