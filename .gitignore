@@ -1,1 +1,22 @@
-.venv-build
+# Entornos virtuales
+.venv/
+.venv-build/
+.venv-test/
+venv/
+
+# Artefactos de build
+build/
+dist/
+*.egg-info/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Notebooks y salidas de prueba
+.ipynb_checkpoints/
+salida*.html
+
+# Credenciales (nunca subir tokens)
+.pypirc
+.env
